@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Diana Paola Fajardo Franco — Portafolio</title>
+
+  <link rel="stylesheet" href="estilos/estilos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <nav class="menu" aria-label="Navegación principal">
+      <button id="btn-open" class="icon-btn" aria-label="Abrir menú"><i class="fas fa-bars" aria-hidden="true"></i></button>
+      <ul class="menu-links" id="menuLinks">
+        <li><a href="#home" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="#perfil" data-i18n="nav_profile">Perfil</a></li>
+        <li><a href="#proyectos" data-i18n="nav_projects">Proyectos</a></li>
+        <li><a href="#certificados" data-i18n="nav_certificados">Certificaciones</a></li>
+        <li><a href="#sobre" data-i18n="nav_sobre">Formación</a></li>
+        <li><a href="#contacto" data-i18n="nav_contacto">Contacto</a></li>
+      </ul>
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Seleccionar idioma">
+        <button class="lang" data-lang="es" aria-pressed="true">ES</button>
+        <button class="lang" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+    </nav>
+
+    <div class="mobile-panel" aria-hidden="true" id="mobilePanel">
+      <button id="btn-close" class="icon-btn mobile-close" aria-label="Cerrar menú"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>
+
+    <main id="home" class="hero" role="main">
+      <div class="container">
+        <figure class="inicio-foto" aria-hidden="true">
+          <img src="assets/img/yo.png" alt="Diana Paola Fajardo Franco" class="yo">
+        </figure>
+
+        <div class="bienvenida">
+          <h1 data-i18n="hero_title">Bienvenido a mi portafolio</h1>
+          <p data-i18n="hero_sub" class="lead">Descubre mi perfil, estudios y certificaciones.</p>
+
+          <div class="hero-cta">
+            <a id="download-cv" href="assets/pdf/cv_diana_paola_fajardo_franco.pdf" download class="bienvenida-btn" data-i18n="download_cv">Descargar CV (PDF)</a>
+            <a class="bienvenida-btn alt" href="#proyectos" data-i18n="see_projects">Ver proyectos</a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </header>
+  <section id="perfil" class="sobre perfil">
+    <div class="wrap">
+      <h2 data-i18n="perfil_title">Perfil profesional</h2>
+      <p class="lead" data-i18n="perfil_parrafo">
+        Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital, con formación técnica en ofimática y enfoque en la administración y desarrollo de sistemas de bases de datos relacionales (RDBMS). Dominio de SQL y experiencia académica en MySQL. Disposición al aprendizaje y trabajo en equipo.
+      </p>
+
+      <div class="contact-card">
+        <p><strong>Nombre:</strong> Diana Paola Fajardo Franco</p>
+        <p><strong>Ubicación:</strong> Mazatlán, Sinaloa, México</p>
+        <p><strong>Email:</strong> <a href="mailto:cetec.paola@gmail.com" class="link-green">cetec.paola@gmail.com</a></p>
+        <p><strong>Teléfono:</strong> 669 431 3371</p>
+      </div>
+    </div>
+  </section>
+  <section id="proyectos" class="proyectos sobre">
+    <div class="wrap">
+      <h2 data-i18n="projects_title">Proyectos principales</h2>
+      <p class="lead" data-i18n="projects_intro">Haz clic en la miniatura para abrir el proyecto (se abre en nueva pestaña).</p>
+
+      <div class="grid">
+        <article class="card">
+          <a href="https://www.figma.com/proto/4g5AfMhlq3xpey8XXIJuII/BLUE-MAZ?node-id=285-29&p=f" target="_blank" rel="noopener">
+            <img src="assets/img/bluemaz_figma.jpg" alt="Proyecto Blue Maz" class="thumb">
+            <h3 data-i18n="proj_bluemaz_title">Propuesta App Bienestar Social BLUEMAZ — Mazatlán</h3>
+          </a>
+        </article>
+
+        <article class="card">
+          <a href="https://www.canva.com/design/DAG5T6xxTPs/" target="_blank" rel="noopener">
+            <img src="assets/img/bluemaz.jpg" alt="Presentación proyecto" class="thumb">
+            <h3 data-i18n="proj_presentation_title">Presentación BLUEMAZ (propuesta)</h3>
+          </a>
+        </article>
+
+        <article class="card">
+          <a href="https://www.canva.com/design/DAGvH1Zy8L0/" target="_blank" rel="noopener">
+            <img src="assets/img/cafeteria.jpg" alt="Cafetería escolar" class="thumb">
+            <h3 data-i18n="proj_cafeteria_title">Front-end Cafetería Escolar — propuesta</h3>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="sobre">
+    <div class="wrap">
+      <h2 data-i18n="skills_title">Habilidades</h2>
+      <div class="skills-grid">
+        <div>
+          <h4 data-i18n="skills_tech">Técnicas</h4>
+          <ul>
+            <li>SQL / MySQL</li>
+            <li>C, C++, Python</li>
+            <li>Básico Java</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="skills_soft">Blandas</h4>
+          <ul>
+            <li>Trabajo en equipo</li>
+            <li>Comunicación</li>
+            <li>Organización</li>
+            <li>Aprendizaje rápido</li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="skills_lang">Idiomas</h4>
+          <ul>
+            <li>Español (nativo)</li>
+            <li>Inglés (B2)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="certificados" class="sobre">
+    <div class="wrap">
+      <h2 data-i18n="certs_title">Certificaciones</h2>
+      <p class="lead" data-i18n="certs_intro">Haz clic en la imagen para verla más grande o descarga el PDF.</p>
+
+      <div class="cert-grid" id="certGrid">
+        <div class="cert-card">
+          <h4>Busqueda en Internet para Universitarios</h4>
+          <img src="assets/img/certificados/busqueda_internet.jpg" alt="Busqueda en Internet" data-full="assets/img/certificados/busqueda_internet.jpg" class="cert-thumb">
+          <a href="assets/pdf/certificados/busqueda_internet.pdf" download class="link-green">Descargar (PDF)</a>
+        </div>
+
+        <div class="cert-card">
+          <h4>Using Computer and Mobile Devices</h4>
+          <img src="assets/img/certificados/using_computer_mobile.jpg" alt="Using Computer" data-full="assets/img/certificados/using_computer_mobile.jpg" class="cert-thumb">
+          <a href="assets/pdf/certificados/using_computer_mobile.pdf" download class="link-green">Descargar (PDF)</a>
+        </div>
+
+        <div class="cert-card">
+          <h4>Introducción a la Ciencia de Datos</h4>
+          <img src="assets/img/certificados/introduccion.jpg" alt="Introducción" data-full="assets/img/certificados/introduccion.jpg" class="cert-thumb">
+          <a href="assets/pdf/certificados/introduccion.pdf" download class="link-green">Descargar (PDF)</a>
+        </div>
+
+        <div class="cert-card">
+          <h4>Python</h4>
+          <img src="assets/img/certificados/python.jpg" alt="Python" data-full="assets/img/certificados/python.jpg" class="cert-thumb">
+          <a href="assets/pdf/certificados/python.pdf" download class="link-green">Descargar (PDF)</a>
+        </div>
+
+        <div class="cert-card">
+          <h4>Conciencia Digital</h4>
+          <img src="assets/img/certificados/conciencia_digital.jpg" alt="Conciencia Digital" data-full="assets/img/certificados/conciencia_digital.jpg" class="cert-thumb">
+          <a href="assets/pdf/certificados/conciencia_digital.pdf" download class="link-green">Descargar (PDF)</a>
+        </div>
+
+        <div class="cert-card">
+          <h4>Finder</h4>
+          <img src="assets/img/certificados/finder.jpg" alt="Finder" data-full="assets/img/certificados/finder.jpg" class="cert-thumb">
+          <a href="assets/pdf/certificados/finder.pdf" download class="link-green">Descargar (PDF)</a>
+        </div>
+
+        <div class="cert-card">
+          <h4>Prompting responsable</h4>
+          <img src="assets/img/certificados/promping_responsable.jpg" alt="Prompting responsable" data-full="assets/img/certificados/promping_responsable.jpg" class="cert-thumb">
+          <a href="assets/pdf/certificados/promping_responsable.pdf" download class="link-green">Descargar (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="sobre">
+    <div class="wrap">
+      <h2 data-i18n="education_title">Formación académica</h2>
+      <p data-i18n="edu_tec"><strong>Técnico en Ofimática (2021-2024)</strong><br>Centro de Estudios Tecnológicos Industrial y de Servicios No. 127 (CETIS 127)</p>
+      <p data-i18n="edu_uni"><strong>Ingeniería en Tecnologías de la Información e Innovación Digital</strong><br>Universidad Politécnica de Sinaloa (UPSIN) — 4.º cuatrimestre</p>
+
+      <h3 data-i18n="certs_summary">Certificados (resumen)</h3>
+      <ul class="lead">
+        <li data-i18n="cert_item_1">Conciencia Digital — Cisco Networking Academy — 14 nov 2024</li>
+        <li data-i18n="cert_item_2">Using Computer and Mobile Devices — Cisco — 02 nov 2024</li>
+        <li data-i18n="cert_item_3">Introducción a la Ciencia de Datos — Santander OpenAcademy — 02 oct 2025</li>
+        <li data-i18n="cert_item_4">Python — Santander OpenAcademy — 02 oct 2025</li>
+        <li data-i18n="cert_item_5">Prompting responsable — Santander OpenAcademy — 02 oct 2025</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contacto" class="sobre">
+    <div class="wrap">
+      <h2 data-i18n="contact_title">Contacto</h2>
+      <p>Email: <a href="mailto:cetec.paola@gmail.com" class="link-green">cetec.paola@gmail.com</a></p>
+      <p>Teléfono: 669 431 3371</p>
+      <p>Descargar CV (PDF): <a href="assets/pdf/cv_diana_paola_fajardo_franco.pdf" download class="link-green">CV — Diana Paola</a></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Diana Paola Fajardo Franco — Portafolio</p>
+    </div>
+  </footer>
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-content" role="dialog" aria-modal="true">
+      <button id="lb-close" class="icon-btn lb-close" aria-label="Cerrar imagen"><i class="fas fa-times"></i></button>
+      <img id="lb-img" src="" alt="">
+      <p id="lb-caption"></p>
+    </div>
+  </div>
+
+  
+  <script>
+  (function(){
+    const BREAKPOINT = 800;
+    const btnOpen = document.getElementById('btn-open');
+    const btnClose = document.getElementById('btn-close');
+    const menuLinks = document.getElementById('menuLinks');
+    const mobilePanel = document.getElementById('mobilePanel');
+    const langSwitch = document.getElementById('langSwitch');
+    const originalMenuParent = menuLinks.parentElement;
+    const originalLangParent = langSwitch.parentElement;
+
+    const strings = {
+      es: {
+        nav_home: "Inicio",
+        nav_profile: "Perfil",
+        nav_projects: "Proyectos",
+        nav_certificados: "Certificaciones",
+        nav_sobre: "Formación",
+        nav_contacto: "Contacto",
+        hero_title: "Bienvenido a mi portafolio",
+        hero_sub: "Descubre mi perfil, estudios y certificaciones.",
+        download_cv: "Descargar CV (PDF)",
+        see_projects: "Ver proyectos",
+        perfil_title: "Perfil profesional",
+        perfil_parrafo: "Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital, con formación técnica en ofimática y enfoque en la administración y desarrollo de sistemas de bases de datos relacionales (RDBMS). Dominio de SQL y experiencia académica en MySQL. Disposición al aprendizaje y trabajo en equipo.",
+        projects_title: "Proyectos principales",
+        projects_intro: "Haz clic en la miniatura para abrir el proyecto (se abre en nueva pestaña).",
+        proj_bluemaz_title: "Propuesta App Bienestar Social BLUEMAZ — Mazatlán",
+        proj_presentation_title: "Presentación BLUEMAZ (propuesta)",
+        proj_cafeteria_title: "Front-end Cafetería Escolar — propuesta",
+        skills_title: "Habilidades",
+        skills_tech: "Técnicas",
+        skills_soft: "Blandas",
+        skills_lang: "Idiomas",
+        certs_title: "Certificaciones",
+        certs_intro: "Haz clic en la imagen para verla más grande o descarga el PDF.",
+        education_title: "Formación académica",
+        edu_tec: "Técnico en Ofimática (2021-2024)<br>Centro de Estudios Tecnológicos Industrial y de Servicios No. 127 (CETIS 127)",
+        edu_uni: "Ingeniería en Tecnologías de la Información e Innovación Digital<br>Universidad Politécnica de Sinaloa (UPSIN) — 4.º cuatrimestre",
+        certs_summary: "Certificados (resumen)",
+        cert_item_1: "Conciencia Digital — Cisco Networking Academy — 14 nov 2024",
+        cert_item_2: "Using Computer and Mobile Devices — Cisco — 02 nov 2024",
+        cert_item_3: "Introducción a la Ciencia de Datos — Santander OpenAcademy — 02 oct 2025",
+        cert_item_4: "Python — Santander OpenAcademy — 02 oct 2025",
+        cert_item_5: "Prompting responsable — Santander OpenAcademy — 02 oct 2025",
+        contact_title: "Contacto"
+      },
+      en: {
+        nav_home: "Home",
+        nav_profile: "Profile",
+        nav_projects: "Projects",
+        nav_certificados: "Certificates",
+        nav_sobre: "Education",
+        nav_contacto: "Contact",
+        hero_title: "Welcome to my portfolio",
+        hero_sub: "Explore my profile, studies and certifications.",
+        download_cv: "Download CV (PDF)",
+        see_projects: "See projects",
+        perfil_title: "Professional profile",
+        perfil_parrafo: "Student of Engineering in Information Technologies and Digital Innovation, with technical training in office automation and focus on administration and development of relational database systems (RDBMS). SQL knowledge and academic experience in MySQL. Willingness to learn and work in teams.",
+        projects_title: "Main projects",
+        projects_intro: "Click a thumbnail to open the project (opens in a new tab).",
+        proj_bluemaz_title: "BLUEMAZ Social Welfare App Proposal — Mazatlán",
+        proj_presentation_title: "BLUEMAZ Presentation (proposal)",
+        proj_cafeteria_title: "School Cafeteria Front-end — proposal",
+        skills_title: "Skills",
+        skills_tech: "Technical",
+        skills_soft: "Soft",
+        skills_lang: "Languages",
+        certs_title: "Certifications",
+        certs_intro: "Click the image to view it larger or download the PDF.",
+        education_title: "Education",
+        edu_tec: "Technical Degree in Office Automation (2021-2024)<br>CETIS 127",
+        edu_uni: "Bachelor in Information Technologies and Digital Innovation<br>Universidad Politécnica de Sinaloa (UPSIN) — 4th term",
+        certs_summary: "Certificates (summary)",
+        cert_item_1: "Digital Awareness — Cisco Networking Academy — 14 Nov 2024",
+        cert_item_2: "Using Computer and Mobile Devices — Cisco — 02 Nov 2024",
+        cert_item_3: "Introduction to Data Science — Santander OpenAcademy — 02 Oct 2025",
+        cert_item_4: "Python — Santander OpenAcademy — 02 Oct 2025",
+        cert_item_5: "Responsible Prompting — Santander OpenAcademy — 02 Oct 2025",
+        contact_title: "Contact"
+      },
+      fr: {
+        nav_home: "Accueil",
+        nav_profile: "Profil",
+        nav_projects: "Projets",
+        nav_certificados: "Certificats",
+        nav_sobre: "Formation",
+        nav_contacto: "Contact",
+        hero_title: "Bienvenue sur mon portfolio",
+        hero_sub: "Découvrez mon profil, mes études et mes certifications.",
+        download_cv: "Télécharger le CV (PDF)",
+        see_projects: "Voir les projets",
+        perfil_title: "Profil professionnel",
+        perfil_parrafo: "Étudiante en Ingénierie des Technologies de l'Information et Innovation Digitale, formation technique en bureautique et axée sur l'administration et le développement de SGBD relationnels (RDBMS). Maîtrise du SQL et expérience académique en MySQL. Volonté d'apprendre et de travailler en équipe.",
+        projects_title: "Projets principaux",
+        projects_intro: "Cliquez sur une vignette pour ouvrir le projet (s'ouvre dans un nouvel onglet).",
+        proj_bluemaz_title: "Proposition d'application BLUEMAZ — Mazatlán",
+        proj_presentation_title: "Présentation BLUEMAZ (proposition)",
+        proj_cafeteria_title: "Front-end Cantine scolaire — proposition",
+        skills_title: "Compétences",
+        skills_tech: "Techniques",
+        skills_soft: "Humaines",
+        skills_lang: "Langues",
+        certs_title: "Certifications",
+        certs_intro: "Cliquez sur l'image pour l'agrandir ou téléchargez le PDF.",
+        education_title: "Formation",
+        edu_tec: "Technicien en Bureautique (2021-2024)<br>CETIS 127",
+        edu_uni: "Ingénierie en Technologies de l'Information et Innovation Digitale<br>Universidad Politécnica de Sinaloa (UPSIN) — 4ème cuatrimestre",
+        certs_summary: "Certificats (résumé)",
+        cert_item_1: "Conscience numérique — Cisco Networking Academy — 14 nov 2024",
+        cert_item_2: "Using Computer and Mobile Devices — Cisco — 02 nov 2024",
+        cert_item_3: "Introduction à la Science des Données — Santander OpenAcademy — 02 oct 2025",
+        cert_item_4: "Python — Santander OpenAcademy — 02 oct 2025",
+        cert_item_5: "Prompting responsable — Santander OpenAcademy — 02 oct 2025",
+        contact_title: "Contact"
+      }
+    };
+
+    function setLang(lang) {
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const key = el.getAttribute('data-i18n');
+        if (!key) return;
+        const val = strings[lang] && strings[lang][key];
+        if (val !== undefined) el.innerHTML = val;
+      });
+      document.querySelectorAll('.lang').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang ? "true" : "false"));
+    }
+
+    function onResize(){
+      if (!menuLinks || !mobilePanel || !langSwitch) return;
+      if (window.innerWidth <= BREAKPOINT) {
+        if (menuLinks.parentElement !== mobilePanel) mobilePanel.appendChild(menuLinks);
+        langSwitch.classList.add('mobile-visible');
+        document.body.classList.remove('menu-open');
+        mobilePanel.setAttribute('aria-hidden','true');
+      } else {
+        if (menuLinks.parentElement !== originalMenuParent) originalMenuParent.appendChild(menuLinks);
+        langSwitch.classList.remove('mobile-visible');
+        document.body.classList.remove('menu-open');
+        mobilePanel.setAttribute('aria-hidden','true');
+      }
+    }
+    onResize();
+    window.addEventListener('resize', onResize);
+
+    
+    btnOpen && btnOpen.addEventListener('click', ()=> {
+      document.body.classList.add('menu-open');
+      mobilePanel.setAttribute('aria-hidden','false');
+    });
+    btnClose && btnClose.addEventListener('click', ()=> {
+      document.body.classList.remove('menu-open');
+      mobilePanel.setAttribute('aria-hidden','true');
+    });
+
+    
+    mobilePanel && mobilePanel.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        document.body.classList.remove('menu-open');
+        mobilePanel.setAttribute('aria-hidden','true');
+      }
+    });
+
+    
+    document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());
+
+    
+    document.querySelectorAll('.lang').forEach(btn=>{
+      btn.addEventListener('click', ()=> setLang(btn.dataset.lang));
+    });
+    setLang('es');
+
+    
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCaption = document.getElementById('lb-caption');
+    const lbClose = document.getElementById('lb-close');
+
+    document.querySelectorAll('.cert-thumb').forEach(img=>{
+      img.addEventListener('click', function(){
+        const full = this.dataset.full || this.src;
+        lbImg.src = full;
+        lbCaption.textContent = this.alt || '';
+        lightbox.setAttribute('aria-hidden','false');
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeLightbox(){
+      lightbox.setAttribute('aria-hidden','true');
+      lightbox.classList.remove('open');
+      lbImg.src = '';
+      document.body.style.overflow = '';
+    }
+    lbClose && lbClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', function(e){
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+
+  })();
+  </script>
+
+</body>
+</html>
